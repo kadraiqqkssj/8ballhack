@@ -14,4 +14,3 @@ dependencyResolutionManagement {
 }
 rootProject.name = "GridOverlay"
 include ':app'
-build.gradle
