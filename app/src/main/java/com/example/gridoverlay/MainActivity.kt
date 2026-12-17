@@ -44,4 +44,3 @@ class MainActivity : Activity() {
         setContentView(layout)
     }
 }
-app/src/main/java/com/example/gridoverlay/OverlayService.kt
